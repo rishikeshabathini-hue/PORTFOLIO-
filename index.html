@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RISHI THE EDITOR — Video Editing Portfolio 2026</title>
+  <meta name="description" content="Rishi The Editor — Versatile video editor specializing in high-retention Instagram Reels, YouTube storytelling, cinematic aftermovies, commercial promos, and motion graphics." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Subtle analog noise layer matching reference dark-grid canvas -->
+  <div class="grain-overlay" aria-hidden="true"></div>
+
+  <!-- Entry Song Curtain (unlocks audio cleanly on first click!) -->
+  <div class="entry-curtain" id="entry-curtain" role="dialog" aria-modal="true" aria-label="Enter Rishi The Editor Portfolio">
+    <div class="entry-card">
+      <div class="entry-logo">
+        <span class="brand-hex" aria-hidden="true"></span>
+        <span>RISHI THE EDITOR</span>
+      </div>
+      <h2 class="entry-title">Editing <span>Portfolio</span> 2026</h2>
+      <p class="entry-sub">Experience with the entry track &amp; live auto-playing video reel previews.</p>
+      <div class="entry-actions">
+        <button type="button" class="btn btn-primary" id="entry-play-btn">
+          <span class="eq-bars on" aria-hidden="true"><i></i><i></i><i></i></span>
+          Enter With Sound
+        </button>
+        <button type="button" class="btn btn-ghost" id="entry-mute-btn">Enter Muted</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Entry Audio Element -->
+  <audio id="entry-audio" preload="auto" loop></audio>
+
+  <!-- Top Minimal Navigation -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand-mark" aria-label="Rishi The Editor Home">
+        <span class="brand-hex" aria-hidden="true"></span>
+        <span class="brand-text" id="nav-brand-name">RISHI <span class="brand-sub">THE EDITOR</span></span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary Navigation">
+        <a href="#about">About</a>
+        <a href="#showreel">Showreel</a>
+        <a href="#work">Selected Work</a>
+        <a href="#services">Services</a>
+        <a href="#contact" class="nav-cta">Book an Edit</a>
+      </nav>
+
+      <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle Menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= HERO (Dark Grid + Flat-Lay Editorial Title) ================= -->
+    <section class="hero-section">
+      <div class="hero-desk-decor" aria-hidden="true">
+        <!-- Tasteful hardware / editing-desk vector & real-frame collage accents -->
+        <div class="desk-prop desk-timeline-card">
+          <div class="mini-window-bar"><span></span><span></span><span></span></div>
+          <div class="mini-tracks">
+            <div class="track track-red"></div>
+            <div class="track track-light"></div>
+            <div class="track track-red short"></div>
+            <div class="track track-muted"></div>
+          </div>
+          <div class="mini-playhead"></div>
+        </div>
+
+        <div class="desk-prop desk-frame-left">
+          <img id="hero-float-left" src="assets/thumbs/p04_board_ac.jpg" alt="" loading="eager" />
+          <span class="frame-tag">2.39:1 • 30fps</span>
+        </div>
+
+        <img class="desk-prop sticker-ace" src="assets/stickers/ace-of-clubs.png" alt="" loading="eager" />
+        <img class="desk-prop sticker-headphones" src="assets/stickers/headphones-stars.png" alt="" loading="eager" />
+        <img class="desk-prop sticker-spotify" src="assets/stickers/spotify-pixel.png" alt="" loading="eager" />
+        <img class="desk-prop sticker-limited" src="assets/stickers/limited-edition.png" alt="" loading="eager" />
+
+        <div class="desk-prop desk-camera-badge">
+          <div class="lens-ring"><div class="lens-core"></div></div>
+          <span class="lens-label">REC ● 00:01:04</span>
+        </div>
+
+        <div class="desk-prop desk-frame-right">
+          <img id="hero-float-right" src="assets/thumbs/p01_aha.jpg" alt="" loading="eager" />
+          <span class="frame-tag">9:16 • REEL</span>
+        </div>
+
+        <div class="desk-prop desk-color-wheel">
+          <div class="wheel-grid">
+            <span></span><span></span><span></span>
+            <span></span><span></span><span></span>
+          </div>
+          <span class="wheel-label">GRADE / LUT</span>
+        </div>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-kicker reveal">
+          <span class="status-dot"></span>
+          <span id="hero-availability">Available for Freelance &amp; Brand Collaborations</span>
+        </div>
+
+        <h1 class="hero-title reveal">
+          <span class="hero-line-top">
+            <span class="hero-badge-pill">VIDEO</span>
+            <span id="hero-title-top">Editing</span>
+          </span>
+          <span class="hero-line-bottom">
+            <span id="hero-title-bottom">Portfolio</span>
+            <span class="hero-year" id="hero-year">2026</span>
+          </span>
+        </h1>
+
+        <p class="hero-script reveal" id="hero-script">by rishi</p>
+
+        <p class="hero-tagline reveal" id="hero-tagline">
+          Versatile Video Editor &amp; Visual Storyteller — fast adaptation across Reels, YouTube, Cinematic, Promo &amp; Motion Graphics.
+        </p>
+
+        <div class="hero-actions reveal">
+          <a href="#work" class="btn btn-primary">Explore Selected Work <span aria-hidden="true">→</span></a>
+          <a href="#contact" class="btn btn-outline">Work With Me</a>
+          <a id="hero-ig-link" href="https://instagram.com/lifewithrish" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4.5"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+            <span id="hero-ig-handle">@lifewithrish</span>
+          </a>
+        </div>
+
+        <div class="hero-scroll-hint" aria-hidden="true">
+          <span>SCROLL</span>
+          <div class="scroll-line"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ABOUT ME (Off-White Paper Editorial Spread) ================= -->
+    <section class="about-section" id="about">
+      <div class="paper-sheet">
+        <div class="container about-grid">
+          <!-- Left: Red Polygon Cutout Portrait Frame -->
+          <div class="about-portrait-col reveal">
+            <div class="portrait-stage">
+              <div class="portrait-red-polygon" aria-hidden="true"></div>
+              <div class="portrait-frame" id="portrait-frame">
+                <img id="about-photo" alt="Rishi The Editor Portrait" hidden />
+                <div class="portrait-placeholder" id="portrait-placeholder">
+                  <svg viewBox="0 0 120 120" width="84" height="84" fill="none" stroke="currentColor" stroke-width="2.2">
+                    <circle cx="60" cy="42" r="20"/>
+                    <path d="M22 104c4-22 20-34 38-34s34 12 38 34"/>
+                  </svg>
+                  <p class="placeholder-title">YOUR PHOTO HERE</p>
+                  <p class="placeholder-sub">Click below to upload &amp; adjust framing</p>
+                </div>
+              </div>
+              <button type="button" class="photo-adjust-btn" id="open-photo-editor" title="Upload and position your portrait">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
+                Adjust Photo
+              </button>
+              <img class="sticker-advisory" src="assets/stickers/parental-advisory.png" alt="" aria-hidden="true" />
+              <div class="tape-sticker" id="about-signature-note">Edited with intent</div>
+            </div>
+
+            <!-- Tilted Polaroid Strip -->
+            <div class="polaroid-strip" id="polaroid-strip" aria-label="Selected moments"></div>
+          </div>
+
+          <!-- Right: Editorial Bio + Experience + Approach + Tools -->
+          <div class="about-copy-col reveal">
+            <div class="about-heading-row">
+              <h2 class="about-heading">
+                <span id="about-greeting">Hey! I'm</span>
+                <span class="about-name" id="about-display-name">Rishi</span>
+              </h2>
+              <div class="aka-stamp" id="about-role-stamp">aka RISHI THE EDITOR</div>
+            </div>
+
+            <div class="about-columns">
+              <div class="about-bio-block" id="about-paragraphs"></div>
+
+              <div class="about-meta-block">
+                <h3 class="paper-subhead">Experience &amp; Highlights</h3>
+                <div class="highlight-list" id="about-highlights"></div>
+
+                <h3 class="paper-subhead mt-md">My Approach</h3>
+                <ul class="approach-list" id="about-approach"></ul>
+
+                <h3 class="paper-subhead mt-md">Tools I use :)</h3>
+                <div class="tool-badge-row" id="about-tools"></div>
+              </div>
+            </div>
+
+            <div class="adaptability-card" id="adaptability-card">
+              <span class="adapt-label" id="adapt-label">Core Strength</span>
+              <h3 class="adapt-title" id="adapt-title">Fast Adaptation Across Every Format</h3>
+              <p class="adapt-text" id="adapt-text"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= MARQUEE TICKER ================= -->
+    <div class="marquee-band" aria-hidden="true">
+      <div class="marquee-track" id="marquee-track"></div>
+    </div>
+
+    <!-- ================= SHOWREEL SECTION ================= -->
+    <section class="showreel-section" id="showreel">
+      <div class="container showreel-grid">
+        <div class="showreel-copy reveal">
+          <div class="camera-graphic sticker-camera-wrap" aria-hidden="true">
+            <img class="sticker-camera-hand" src="assets/stickers/camera-hand.png" alt="" />
+          </div>
+
+          <p class="section-eyebrow">Featured Cut</p>
+          <h2 class="showreel-title">
+            <span class="red-asterisk">✳</span>
+            <span id="showreel-title">Showreel</span>
+          </h2>
+          <p class="showreel-script" id="showreel-script">by rishi</p>
+          <p class="showreel-caption" id="showreel-caption"></p>
+
+          <div class="showreel-stats" id="showreel-stats"></div>
+        </div>
+
+        <div class="showreel-stage reveal" id="showreel-stage">
+          <!-- Populated dynamically with featured red-framed video preview -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FILTER NAV & CATEGORY SHOWCASES ================= -->
+    <section class="work-section" id="work">
+      <div class="container">
+        <div class="work-topbar reveal">
+          <div>
+            <p class="section-eyebrow">Curated Portfolio</p>
+            <h2 class="work-main-heading">Selected <span class="text-red">Projects</span></h2>
+          </div>
+          <div class="filter-pills" id="filter-pills" role="tablist" aria-label="Filter projects by category"></div>
+        </div>
+      </div>
+
+      <div id="category-sections"></div>
+    </section>
+
+    <!-- ================= SERVICES & ADAPTABILITY STRIP ================= -->
+    <section class="services-section" id="services">
+      <div class="container">
+        <div class="services-header reveal">
+          <p class="section-eyebrow">What I Deliver</p>
+          <h2 class="work-main-heading">Editing <span class="text-red">Services</span></h2>
+          <p class="services-lead">I adapt quickly to new niches, brand guidelines, pacing styles, and creative references — so you get tailored edits instead of generic templates.</p>
+        </div>
+
+        <div class="services-grid" id="services-grid"></div>
+      </div>
+    </section>
+
+    <!-- ================= BOOKING / APPOINTMENT & CONTACT SECTION ================= -->
+    <section class="contact-section" id="contact">
+      <div class="container">
+        <div class="booking-shell reveal">
+          <div class="booking-header">
+            <div class="booking-header-left">
+              <p class="section-eyebrow">Appointment Booking &amp; Direct Contact</p>
+              <h2 class="contact-headline" id="contact-headline">Book Your Edit Slot</h2>
+              <p class="contact-subtext" id="contact-subtext"></p>
+              <div class="contact-location" id="contact-location"></div>
+            </div>
+
+            <div class="booking-direct-strip">
+              <div class="contact-tile-wrap">
+                <a id="contact-ig-btn" href="https://www.instagram.com/lifewithrish/" target="_blank" rel="noopener noreferrer" class="contact-link-tile primary">
+                  <span class="tile-label">Instagram DM</span>
+                  <strong id="contact-ig-handle">@lifewithrish</strong>
+                  <span class="tile-arrow">↗</span>
+                </a>
+                <button type="button" class="tile-copy-btn" data-copy-target="contact-ig-handle">Copy</button>
+              </div>
+
+              <div class="contact-tile-wrap">
+                <a id="contact-email-btn" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=rishikeshabathini@gmail.com" target="_blank" rel="noopener noreferrer" class="contact-link-tile">
+                  <span class="tile-label">Gmail Web / Direct Email</span>
+                  <strong id="contact-email">rishikeshabathini@gmail.com</strong>
+                  <span class="tile-arrow">↗</span>
+                </a>
+                <button type="button" class="tile-copy-btn" data-copy-target="contact-email">Copy</button>
+              </div>
+
+              <div class="contact-tile-wrap">
+                <a id="contact-wa-btn" href="https://wa.me/918639892527?text=Hi%20Rishi%2C%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20book%20an%20edit!" target="_blank" rel="noopener noreferrer" class="contact-link-tile">
+                  <span class="tile-label">Call / WhatsApp Slot</span>
+                  <strong id="contact-wa-text">+91 8639892527</strong>
+                  <span class="tile-arrow">↗</span>
+                </a>
+                <button type="button" class="tile-copy-btn" data-copy-value="8639892527">Copy</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="booking-divider"></div>
+
+          <!-- Interactive Appointment Form -->
+          <form class="booking-form" id="booking-form" novalidate>
+            <div class="booking-grid">
+              <div class="booking-col">
+                <h3 class="booking-step-title"><span>01</span> Your Details</h3>
+                <div class="studio-field">
+                  <label for="bk-name">Full Name *</label>
+                  <input id="bk-name" name="name" type="text" placeholder="Enter your full name" required />
+                </div>
+                <div class="studio-row-2">
+                  <div class="studio-field">
+                    <label for="bk-phone">Contact / WhatsApp *</label>
+                    <input id="bk-phone" name="phone" type="tel" placeholder="+91 9XXXXXXXXX" required />
+                  </div>
+                  <div class="studio-field">
+                    <label for="bk-email">Email ID *</label>
+                    <input id="bk-email" name="email" type="email" placeholder="you@email.com" required />
+                  </div>
+                </div>
+                <div class="studio-field">
+                  <label for="bk-notes">Project Brief / Reference Link (Optional)</label>
+                  <textarea id="bk-notes" name="notes" placeholder="Share footage link, deadline, style reference, or special notes..."></textarea>
+                </div>
+              </div>
+
+              <div class="booking-col">
+                <h3 class="booking-step-title"><span>02</span> Choose Slot, Video Type &amp; Format</h3>
+                <div class="studio-field">
+                  <label for="bk-date">Preferred Date *</label>
+                  <input id="bk-date" name="date" type="date" required />
+                </div>
+                <div class="studio-field">
+                  <label>Preferred Time Slot *</label>
+                  <div class="choice-pills" id="bk-slots"></div>
+                </div>
+                <div class="studio-field">
+                  <label>Type of Video Needed *</label>
+                  <div class="choice-pills" id="bk-video-types"></div>
+                </div>
+                <div class="studio-field">
+                  <label>Video Format / Aspect Ratio *</label>
+                  <div class="choice-pills" id="bk-video-formats"></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="booking-submit-row">
+              <button type="submit" class="btn btn-primary" id="bk-submit-btn">
+                Confirm &amp; Book Appointment →
+              </button>
+              <p class="booking-notify-note">
+                Sends instant notification to <strong>rishikeshabathini@gmail.com</strong> &amp; WhatsApp <strong>8639892527</strong> on booking and cancellation.
+              </p>
+            </div>
+            <div class="booking-status-banner" id="bk-status-banner" hidden></div>
+          </form>
+
+          <!-- Confirmed / Cancellable Appointments List -->
+          <div class="my-bookings-wrap" id="my-bookings-wrap" hidden>
+            <div class="my-bookings-head">
+              <h3>Your Appointments &amp; Manage / Cancel</h3>
+              <span class="my-bookings-sub">Cancel anytime to free the slot and notify Rishi instantly.</span>
+            </div>
+            <div class="bookings-list" id="bookings-list"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer Marquee + Badge -->
+  <div class="marquee-band" aria-hidden="true">
+    <div class="marquee-track" id="footer-marquee-track"></div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-tape" id="footer-badge">created by RISHI THE EDITOR</div>
+      <div class="footer-brand-center">
+        <span class="brand-hex small" aria-hidden="true"></span>
+        <span>RISHI THE EDITOR</span>
+      </div>
+      <div class="footer-meta">
+        <a id="footer-ig-link" href="https://instagram.com/lifewithrish" target="_blank" rel="noopener noreferrer">@lifewithrish</a>
+        <span id="footer-year">2026</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= VIDEO LIGHTBOX MODAL ================= -->
+  <div class="modal-backdrop" id="video-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-dialog">
+      <button class="modal-close" id="modal-close" aria-label="Close video preview">✕</button>
+      <div class="modal-layout">
+        <div class="modal-player-wrap" id="modal-player-wrap"></div>
+        <div class="modal-info">
+          <span class="modal-cat" id="modal-cat"></span>
+          <h3 class="modal-title" id="modal-title"></h3>
+          <p class="modal-desc" id="modal-desc"></p>
+
+          <dl class="modal-specs" id="modal-specs"></dl>
+
+          <div class="modal-tags" id="modal-tags"></div>
+          <div class="modal-tools" id="modal-tools"></div>
+
+          <div class="modal-actions">
+            <a id="modal-external-link" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">Open Original Link ↗</a>
+            <a href="#contact" class="btn btn-primary btn-sm" id="modal-cta-btn">Edit Like This →</a>
+          </div>
+          <div class="modal-nav-row">
+            <button type="button" class="btn-nav" id="modal-prev">← Previous</button>
+            <button type="button" class="btn-nav" id="modal-next">Next →</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating Sound Toggle Pill -->
+  <button class="sound-fab" id="sound-fab" type="button" aria-label="Toggle entry music" title="Play / Mute Entry Song">
+    <span class="eq-bars" id="sound-eq" aria-hidden="true"><i></i><i></i><i></i></span>
+    <span id="sound-label">Music Off</span>
+  </button>
+
+  <!-- ================= BUILT-IN LIVE EDIT STUDIO (Step 6 Control) ================= -->
+  <button class="studio-fab" id="studio-fab" type="button" title="Customize portfolio content, projects, photo & export config">
+    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 1 1 3 3L7 19l-4 1 1-4Z"/></svg>
+    <span>Edit Studio</span>
+  </button>
+
+  <aside class="studio-drawer" id="studio-drawer" aria-label="Portfolio Live Editor" hidden>
+    <div class="studio-head">
+      <div>
+        <h3>Portfolio Edit Studio</h3>
+        <p>Live edits save in browser • Export to keep permanently</p>
+      </div>
+      <button type="button" class="studio-close" id="studio-close" aria-label="Close Edit Studio">✕</button>
+    </div>
+
+    <div class="studio-tabs" role="tablist">
+      <button type="button" class="studio-tab active" data-tab="projects">Projects</button>
+      <button type="button" class="studio-tab" data-tab="photo">Photo</button>
+      <button type="button" class="studio-tab" data-tab="bookings">Bookings</button>
+      <button type="button" class="studio-tab" data-tab="about">About</button>
+      <button type="button" class="studio-tab" data-tab="contact">Contact</button>
+    </div>
+
+    <div class="studio-body" id="studio-body"></div>
+
+    <div class="studio-foot">
+      <button type="button" class="btn btn-primary btn-sm" id="studio-export-btn">Export portfolio-config.js</button>
+      <button type="button" class="btn btn-outline btn-sm" id="studio-reset-btn">Reset Defaults</button>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="portfolio-config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
